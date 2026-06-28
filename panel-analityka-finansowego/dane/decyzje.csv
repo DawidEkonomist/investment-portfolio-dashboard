@@ -1,0 +1,297 @@
+ID,Data,Decyzja,Wplyw,EfektMiesieczny
+K001,2024-10-17,Opóźnienie wdrożenia produktu,negatywny,-19700
+K001,2024-05-17,Opóźnienie wdrożenia produktu,negatywny,-9800
+K001,2024-01-04,Inwestycja w automatyzację,pozytywny,22400
+K001,2024-02-27,Wprowadzenie nowej linii produktowej,pozytywny,27400
+K001,2024-01-01,Podwyżka cen o 8%,pozytywny,23400
+K002,2024-10-01,Redukcja zatrudnienia o 10%,negatywny,18500
+K002,2024-12-14,Ekspansja na rynek zagraniczny,pozytywny,43800
+K002,2025-02-22,Wdrożenie systemu CRM,pozytywny,6300
+K002,2024-06-18,Ekspansja na rynek zagraniczny,pozytywny,17100
+K002,2025-06-22,Wstrzymanie kampanii reklamowej,negatywny,-8400
+K002,2024-09-26,Wzrost kosztów najmu,negatywny,-17600
+K002,2024-01-09,Zwiększenie budżetu marketingowego o 20%,pozytywny,22600
+K002,2024-09-11,Inwestycja w automatyzację,pozytywny,13100
+K003,2024-09-27,Podwyżka cen o 8%,pozytywny,35500
+K003,2024-05-18,Renegocjacja umów z dostawcami,pozytywny,17500
+K003,2024-11-05,Wdrożenie systemu CRM,pozytywny,11400
+K003,2024-09-10,Wprowadzenie nowej linii produktowej,pozytywny,38700
+K004,2024-06-22,Opóźnienie wdrożenia produktu,negatywny,-26200
+K004,2025-04-18,Redukcja zatrudnienia o 10%,negatywny,29100
+K004,2024-08-17,Renegocjacja umów z dostawcami,pozytywny,12300
+K004,2024-03-15,Otwarcie nowego oddziału,neutralny,21200
+K005,2024-07-19,Opóźnienie wdrożenia produktu,negatywny,-28100
+K005,2025-03-13,Ekspansja na rynek zagraniczny,pozytywny,75600
+K005,2024-04-26,Opóźnienie wdrożenia produktu,negatywny,-5300
+K005,2024-01-08,Inwestycja w automatyzację,pozytywny,15300
+K005,2024-06-17,Renegocjacja umów z dostawcami,pozytywny,10300
+K005,2024-03-09,Podwyżka cen o 8%,pozytywny,11700
+K006,2024-10-02,Otwarcie nowego oddziału,neutralny,26100
+K006,2024-07-10,Utrata kluczowego klienta,negatywny,-52400
+K006,2024-05-15,Inwestycja w automatyzację,pozytywny,44500
+K006,2025-04-22,Redukcja zatrudnienia o 10%,negatywny,11200
+K006,2024-02-26,Renegocjacja umów z dostawcami,pozytywny,16900
+K007,2025-03-19,Opóźnienie wdrożenia produktu,negatywny,-21900
+K007,2024-12-01,Inwestycja w automatyzację,pozytywny,36100
+K007,2024-12-26,Inwestycja w automatyzację,pozytywny,17300
+K007,2024-01-12,Zatrudnienie 3 nowych handlowców,neutralny,3600
+K007,2024-01-28,Zwiększenie budżetu marketingowego o 20%,pozytywny,27100
+K007,2025-06-26,Otwarcie nowego oddziału,neutralny,-35100
+K007,2024-11-14,Opóźnienie wdrożenia produktu,negatywny,-23500
+K008,2024-08-02,Otwarcie nowego oddziału,neutralny,-7800
+K008,2025-04-22,Redukcja zatrudnienia o 10%,negatywny,19800
+K008,2024-02-21,Inwestycja w automatyzację,pozytywny,32100
+K008,2024-12-07,Utrata kluczowego klienta,negatywny,-35600
+K008,2025-06-21,Renegocjacja umów z dostawcami,pozytywny,15500
+K008,2025-01-18,Opóźnienie wdrożenia produktu,negatywny,-8500
+K009,2024-08-12,Inwestycja w automatyzację,pozytywny,11100
+K009,2024-06-01,Zwiększenie budżetu marketingowego o 20%,pozytywny,14600
+K009,2024-02-02,Wdrożenie systemu CRM,pozytywny,15700
+K009,2024-07-01,Zwiększenie budżetu marketingowego o 20%,pozytywny,33600
+K009,2024-06-13,Renegocjacja umów z dostawcami,pozytywny,8900
+K009,2024-03-14,Zatrudnienie 3 nowych handlowców,neutralny,7200
+K010,2024-12-04,Wdrożenie systemu CRM,pozytywny,3800
+K010,2024-02-14,Wstrzymanie kampanii reklamowej,negatywny,-19200
+K010,2025-04-03,Wzrost kosztów najmu,negatywny,-8400
+K010,2025-04-03,Wzrost kosztów najmu,negatywny,-4700
+K011,2025-06-15,Redukcja zatrudnienia o 10%,negatywny,18200
+K011,2024-08-24,Podwyżka cen o 8%,pozytywny,37000
+K011,2025-04-03,Wstrzymanie kampanii reklamowej,negatywny,-21600
+K011,2025-05-20,Zwiększenie budżetu marketingowego o 20%,pozytywny,29200
+K011,2024-01-01,Inwestycja w automatyzację,pozytywny,14500
+K011,2024-05-06,Otwarcie nowego oddziału,neutralny,37100
+K011,2025-04-01,Utrata kluczowego klienta,negatywny,-17600
+K011,2025-02-20,Redukcja zatrudnienia o 10%,negatywny,12900
+K012,2024-02-28,Utrata kluczowego klienta,negatywny,-31800
+K012,2024-06-21,Opóźnienie wdrożenia produktu,negatywny,-9000
+K012,2025-05-20,Otwarcie nowego oddziału,neutralny,34300
+K012,2024-02-10,Wstrzymanie kampanii reklamowej,negatywny,-7400
+K012,2024-08-03,Podwyżka cen o 8%,pozytywny,32900
+K012,2024-08-16,Ekspansja na rynek zagraniczny,pozytywny,62000
+K012,2025-01-21,Wdrożenie systemu CRM,pozytywny,11500
+K012,2024-11-28,Zatrudnienie 3 nowych handlowców,neutralny,29800
+K013,2024-09-17,Zatrudnienie 3 nowych handlowców,neutralny,25400
+K013,2025-02-21,Wdrożenie systemu CRM,pozytywny,7200
+K013,2024-07-05,Utrata kluczowego klienta,negatywny,-59400
+K013,2024-03-15,Zmiana dostawcy logistyki,neutralny,-4100
+K013,2024-02-07,Ekspansja na rynek zagraniczny,pozytywny,72500
+K013,2024-11-02,Zatrudnienie 3 nowych handlowców,neutralny,-900
+K013,2025-04-27,Zwiększenie budżetu marketingowego o 20%,pozytywny,21300
+K014,2024-01-26,Wdrożenie systemu CRM,pozytywny,17900
+K014,2024-01-23,Utrata kluczowego klienta,negatywny,-40900
+K014,2024-05-05,Wzrost kosztów najmu,negatywny,-7000
+K014,2024-11-08,Podwyżka cen o 8%,pozytywny,35700
+K014,2025-06-27,Renegocjacja umów z dostawcami,pozytywny,9800
+K014,2024-10-16,Renegocjacja umów z dostawcami,pozytywny,10400
+K015,2024-07-01,Redukcja zatrudnienia o 10%,negatywny,29200
+K015,2024-10-09,Opóźnienie wdrożenia produktu,negatywny,-20100
+K015,2024-03-04,Otwarcie nowego oddziału,neutralny,34600
+K015,2024-08-07,Utrata kluczowego klienta,negatywny,-55600
+K015,2024-06-02,Otwarcie nowego oddziału,neutralny,-11300
+K015,2024-10-19,Zwiększenie budżetu marketingowego o 20%,pozytywny,11000
+K015,2024-06-04,Wdrożenie systemu CRM,pozytywny,9200
+K016,2025-03-05,Wprowadzenie nowej linii produktowej,pozytywny,49700
+K016,2025-06-07,Inwestycja w automatyzację,pozytywny,30200
+K016,2024-11-13,Opóźnienie wdrożenia produktu,negatywny,-17100
+K016,2024-04-25,Wzrost kosztów najmu,negatywny,-8700
+K016,2024-06-03,Inwestycja w automatyzację,pozytywny,41800
+K016,2025-05-04,Renegocjacja umów z dostawcami,pozytywny,6100
+K016,2024-11-27,Wzrost kosztów najmu,negatywny,-17000
+K016,2025-05-15,Zatrudnienie 3 nowych handlowców,neutralny,1500
+K017,2024-11-14,Wstrzymanie kampanii reklamowej,negatywny,-11200
+K017,2025-02-28,Wprowadzenie nowej linii produktowej,pozytywny,59100
+K017,2024-06-22,Wprowadzenie nowej linii produktowej,pozytywny,15000
+K017,2024-04-13,Opóźnienie wdrożenia produktu,negatywny,-16200
+K018,2024-02-07,Wdrożenie systemu CRM,pozytywny,7300
+K018,2024-08-11,Renegocjacja umów z dostawcami,pozytywny,8000
+K018,2025-03-11,Wzrost kosztów najmu,negatywny,-19300
+K018,2025-03-07,Zatrudnienie 3 nowych handlowców,neutralny,27600
+K018,2024-09-26,Renegocjacja umów z dostawcami,pozytywny,5300
+K018,2024-10-24,Wprowadzenie nowej linii produktowej,pozytywny,20800
+K018,2024-11-19,Wprowadzenie nowej linii produktowej,pozytywny,30200
+K018,2024-03-02,Wstrzymanie kampanii reklamowej,negatywny,-19400
+K019,2024-04-14,Inwestycja w automatyzację,pozytywny,32900
+K019,2024-11-17,Ekspansja na rynek zagraniczny,pozytywny,57900
+K019,2025-01-10,Wstrzymanie kampanii reklamowej,negatywny,-3100
+K019,2024-11-25,Wstrzymanie kampanii reklamowej,negatywny,-24700
+K019,2024-03-07,Zatrudnienie 3 nowych handlowców,neutralny,1200
+K019,2024-10-19,Wstrzymanie kampanii reklamowej,negatywny,-1500
+K019,2025-06-13,Inwestycja w automatyzację,pozytywny,16700
+K019,2025-03-23,Wstrzymanie kampanii reklamowej,negatywny,2100
+K020,2025-01-21,Zatrudnienie 3 nowych handlowców,neutralny,13000
+K020,2024-01-09,Inwestycja w automatyzację,pozytywny,10200
+K020,2024-04-27,Redukcja zatrudnienia o 10%,negatywny,29000
+K020,2025-05-14,Renegocjacja umów z dostawcami,pozytywny,19800
+K020,2024-06-09,Redukcja zatrudnienia o 10%,negatywny,25200
+K020,2024-03-12,Opóźnienie wdrożenia produktu,negatywny,-11000
+K021,2024-04-23,Zwiększenie budżetu marketingowego o 20%,pozytywny,16100
+K021,2024-05-19,Wprowadzenie nowej linii produktowej,pozytywny,23700
+K021,2024-03-25,Ekspansja na rynek zagraniczny,pozytywny,37300
+K021,2025-01-11,Podwyżka cen o 8%,pozytywny,12600
+K021,2024-07-23,Redukcja zatrudnienia o 10%,negatywny,20600
+K022,2024-01-16,Ekspansja na rynek zagraniczny,pozytywny,79000
+K022,2024-09-04,Wzrost kosztów najmu,negatywny,-9300
+K022,2024-11-16,Podwyżka cen o 8%,pozytywny,10400
+K022,2024-09-16,Podwyżka cen o 8%,pozytywny,19400
+K022,2025-02-21,Redukcja zatrudnienia o 10%,negatywny,19900
+K022,2024-08-09,Inwestycja w automatyzację,pozytywny,42900
+K023,2024-12-13,Ekspansja na rynek zagraniczny,pozytywny,76200
+K023,2024-08-07,Wzrost kosztów najmu,negatywny,-14100
+K023,2024-12-12,Renegocjacja umów z dostawcami,pozytywny,17900
+K023,2024-06-01,Inwestycja w automatyzację,pozytywny,36200
+K023,2024-07-28,Zatrudnienie 3 nowych handlowców,neutralny,28800
+K023,2025-03-09,Wdrożenie systemu CRM,pozytywny,7800
+K024,2024-08-15,Podwyżka cen o 8%,pozytywny,13000
+K024,2024-09-01,Utrata kluczowego klienta,negatywny,-29800
+K024,2024-10-02,Ekspansja na rynek zagraniczny,pozytywny,78400
+K024,2024-10-21,Wzrost kosztów najmu,negatywny,-15400
+K025,2024-10-12,Zatrudnienie 3 nowych handlowców,neutralny,16400
+K025,2024-11-27,Inwestycja w automatyzację,pozytywny,31500
+K025,2024-02-03,Zwiększenie budżetu marketingowego o 20%,pozytywny,22300
+K025,2025-04-13,Wdrożenie systemu CRM,pozytywny,12100
+K025,2025-06-03,Zmiana dostawcy logistyki,neutralny,8700
+K025,2024-03-21,Wprowadzenie nowej linii produktowej,pozytywny,59700
+K025,2024-06-15,Wstrzymanie kampanii reklamowej,negatywny,-7200
+K025,2024-03-21,Wdrożenie systemu CRM,pozytywny,8100
+K026,2024-01-18,Redukcja zatrudnienia o 10%,negatywny,12600
+K026,2025-05-17,Zwiększenie budżetu marketingowego o 20%,pozytywny,18500
+K026,2024-04-04,Ekspansja na rynek zagraniczny,pozytywny,87800
+K026,2025-01-08,Ekspansja na rynek zagraniczny,pozytywny,75500
+K026,2024-11-27,Wstrzymanie kampanii reklamowej,negatywny,-19900
+K027,2024-08-24,Ekspansja na rynek zagraniczny,pozytywny,60800
+K027,2024-01-16,Ekspansja na rynek zagraniczny,pozytywny,24200
+K027,2025-02-13,Wprowadzenie nowej linii produktowej,pozytywny,22600
+K027,2025-03-06,Renegocjacja umów z dostawcami,pozytywny,13600
+K028,2025-02-04,Wdrożenie systemu CRM,pozytywny,12700
+K028,2025-01-23,Wzrost kosztów najmu,negatywny,-15100
+K028,2025-03-22,Opóźnienie wdrożenia produktu,negatywny,-11800
+K028,2024-07-06,Podwyżka cen o 8%,pozytywny,14000
+K028,2025-03-19,Ekspansja na rynek zagraniczny,pozytywny,36200
+K029,2024-11-11,Redukcja zatrudnienia o 10%,negatywny,15200
+K029,2025-02-25,Wstrzymanie kampanii reklamowej,negatywny,-2100
+K029,2024-08-12,Wdrożenie systemu CRM,pozytywny,8300
+K029,2024-07-11,Otwarcie nowego oddziału,neutralny,38800
+K030,2024-10-07,Podwyżka cen o 8%,pozytywny,28700
+K030,2024-03-24,Redukcja zatrudnienia o 10%,negatywny,14700
+K030,2024-07-14,Wzrost kosztów najmu,negatywny,-14300
+K030,2024-10-07,Inwestycja w automatyzację,pozytywny,22000
+K030,2024-04-09,Otwarcie nowego oddziału,neutralny,-20300
+K030,2024-04-22,Inwestycja w automatyzację,pozytywny,15400
+K030,2025-01-07,Zwiększenie budżetu marketingowego o 20%,pozytywny,19000
+K031,2024-05-25,Opóźnienie wdrożenia produktu,negatywny,-23400
+K031,2024-08-02,Inwestycja w automatyzację,pozytywny,41200
+K031,2024-01-06,Wprowadzenie nowej linii produktowej,pozytywny,54300
+K031,2024-11-19,Zatrudnienie 3 nowych handlowców,neutralny,9700
+K031,2025-05-11,Redukcja zatrudnienia o 10%,negatywny,24700
+K031,2025-05-16,Ekspansja na rynek zagraniczny,pozytywny,83600
+K032,2024-07-24,Zmiana dostawcy logistyki,neutralny,4000
+K032,2024-04-01,Inwestycja w automatyzację,pozytywny,16100
+K032,2024-03-05,Zatrudnienie 3 nowych handlowców,neutralny,-9200
+K032,2024-01-15,Wzrost kosztów najmu,negatywny,-9300
+K033,2025-04-21,Wprowadzenie nowej linii produktowej,pozytywny,53500
+K033,2024-05-14,Zwiększenie budżetu marketingowego o 20%,pozytywny,12100
+K033,2025-03-23,Wzrost kosztów najmu,negatywny,-8200
+K033,2025-03-28,Ekspansja na rynek zagraniczny,pozytywny,37700
+K033,2024-02-10,Podwyżka cen o 8%,pozytywny,39800
+K033,2025-05-12,Redukcja zatrudnienia o 10%,negatywny,17100
+K033,2024-02-20,Podwyżka cen o 8%,pozytywny,38600
+K033,2024-12-25,Renegocjacja umów z dostawcami,pozytywny,17300
+K034,2024-09-22,Otwarcie nowego oddziału,neutralny,43400
+K034,2024-07-28,Utrata kluczowego klienta,negatywny,-46200
+K034,2025-05-18,Wdrożenie systemu CRM,pozytywny,14800
+K034,2025-01-12,Ekspansja na rynek zagraniczny,pozytywny,17300
+K034,2024-12-27,Wdrożenie systemu CRM,pozytywny,14000
+K035,2024-12-04,Wzrost kosztów najmu,negatywny,-19300
+K035,2025-05-13,Zmiana dostawcy logistyki,neutralny,-1500
+K035,2025-05-20,Zatrudnienie 3 nowych handlowców,neutralny,-2200
+K035,2024-03-18,Utrata kluczowego klienta,negatywny,-25200
+K036,2024-06-05,Inwestycja w automatyzację,pozytywny,20800
+K036,2025-02-06,Podwyżka cen o 8%,pozytywny,23900
+K036,2025-01-27,Wdrożenie systemu CRM,pozytywny,9700
+K036,2025-03-24,Opóźnienie wdrożenia produktu,negatywny,-24800
+K036,2024-12-28,Inwestycja w automatyzację,pozytywny,40300
+K036,2024-09-26,Podwyżka cen o 8%,pozytywny,20000
+K037,2024-08-07,Podwyżka cen o 8%,pozytywny,25900
+K037,2024-10-28,Utrata kluczowego klienta,negatywny,-43300
+K037,2024-07-01,Podwyżka cen o 8%,pozytywny,24600
+K037,2024-11-15,Wdrożenie systemu CRM,pozytywny,12800
+K037,2024-01-13,Otwarcie nowego oddziału,neutralny,42900
+K037,2024-08-07,Zwiększenie budżetu marketingowego o 20%,pozytywny,12600
+K037,2025-06-24,Redukcja zatrudnienia o 10%,negatywny,25500
+K038,2024-09-01,Wdrożenie systemu CRM,pozytywny,16900
+K038,2024-01-18,Podwyżka cen o 8%,pozytywny,21900
+K038,2025-01-28,Ekspansja na rynek zagraniczny,pozytywny,46200
+K038,2024-02-06,Redukcja zatrudnienia o 10%,negatywny,14100
+K038,2025-06-15,Wprowadzenie nowej linii produktowej,pozytywny,52800
+K039,2025-05-18,Wstrzymanie kampanii reklamowej,negatywny,-16700
+K039,2024-04-17,Opóźnienie wdrożenia produktu,negatywny,-18300
+K039,2024-06-27,Zwiększenie budżetu marketingowego o 20%,pozytywny,31600
+K039,2024-06-23,Zatrudnienie 3 nowych handlowców,neutralny,16400
+K039,2024-05-13,Wdrożenie systemu CRM,pozytywny,5300
+K039,2025-05-22,Zatrudnienie 3 nowych handlowców,neutralny,27600
+K039,2024-09-18,Zmiana dostawcy logistyki,neutralny,2100
+K040,2024-04-13,Redukcja zatrudnienia o 10%,negatywny,21700
+K040,2025-03-15,Renegocjacja umów z dostawcami,pozytywny,20900
+K040,2024-11-07,Wstrzymanie kampanii reklamowej,negatywny,600
+K040,2024-11-09,Redukcja zatrudnienia o 10%,negatywny,20000
+K041,2025-02-08,Wdrożenie systemu CRM,pozytywny,5900
+K041,2025-02-17,Utrata kluczowego klienta,negatywny,-25900
+K041,2024-03-01,Otwarcie nowego oddziału,neutralny,31600
+K041,2024-09-08,Renegocjacja umów z dostawcami,pozytywny,15000
+K041,2025-04-18,Redukcja zatrudnienia o 10%,negatywny,15700
+K041,2025-05-27,Wzrost kosztów najmu,negatywny,-13700
+K042,2025-01-26,Redukcja zatrudnienia o 10%,negatywny,14800
+K042,2024-04-26,Podwyżka cen o 8%,pozytywny,32300
+K042,2024-05-28,Redukcja zatrudnienia o 10%,negatywny,18000
+K042,2024-01-27,Zmiana dostawcy logistyki,neutralny,8400
+K042,2025-02-09,Podwyżka cen o 8%,pozytywny,13000
+K042,2024-09-08,Wprowadzenie nowej linii produktowej,pozytywny,58700
+K042,2024-02-01,Zmiana dostawcy logistyki,neutralny,-7700
+K042,2024-10-04,Podwyżka cen o 8%,pozytywny,40000
+K043,2024-12-20,Otwarcie nowego oddziału,neutralny,49400
+K043,2025-03-11,Wzrost kosztów najmu,negatywny,-18800
+K043,2025-01-28,Utrata kluczowego klienta,negatywny,-30800
+K043,2024-09-11,Zatrudnienie 3 nowych handlowców,neutralny,14000
+K043,2024-04-27,Wprowadzenie nowej linii produktowej,pozytywny,54100
+K044,2024-02-12,Redukcja zatrudnienia o 10%,negatywny,19800
+K044,2025-06-13,Wdrożenie systemu CRM,pozytywny,3200
+K044,2024-03-09,Podwyżka cen o 8%,pozytywny,21200
+K044,2024-03-18,Wzrost kosztów najmu,negatywny,-16900
+K044,2025-01-28,Opóźnienie wdrożenia produktu,negatywny,-9000
+K044,2025-05-16,Podwyżka cen o 8%,pozytywny,24500
+K045,2025-05-21,Wzrost kosztów najmu,negatywny,-16800
+K045,2024-08-08,Inwestycja w automatyzację,pozytywny,15300
+K045,2024-01-14,Utrata kluczowego klienta,negatywny,-22500
+K045,2024-11-13,Opóźnienie wdrożenia produktu,negatywny,-27800
+K045,2024-04-07,Inwestycja w automatyzację,pozytywny,29900
+K046,2024-09-26,Zwiększenie budżetu marketingowego o 20%,pozytywny,22500
+K046,2025-02-21,Ekspansja na rynek zagraniczny,pozytywny,71300
+K046,2024-03-20,Inwestycja w automatyzację,pozytywny,9000
+K046,2025-05-01,Zatrudnienie 3 nowych handlowców,neutralny,12000
+K046,2024-07-21,Zmiana dostawcy logistyki,neutralny,-2900
+K046,2024-09-16,Utrata kluczowego klienta,negatywny,-29700
+K047,2024-04-25,Zmiana dostawcy logistyki,neutralny,13700
+K047,2024-08-15,Otwarcie nowego oddziału,neutralny,-24800
+K047,2024-10-13,Zwiększenie budżetu marketingowego o 20%,pozytywny,26200
+K047,2025-05-27,Zmiana dostawcy logistyki,neutralny,5900
+K047,2025-02-08,Wzrost kosztów najmu,negatywny,-13400
+K047,2024-02-06,Zmiana dostawcy logistyki,neutralny,-1200
+K047,2024-10-28,Utrata kluczowego klienta,negatywny,-48100
+K048,2025-03-25,Zmiana dostawcy logistyki,neutralny,12800
+K048,2024-07-11,Renegocjacja umów z dostawcami,pozytywny,17400
+K048,2024-09-27,Renegocjacja umów z dostawcami,pozytywny,10700
+K048,2025-03-27,Ekspansja na rynek zagraniczny,pozytywny,49800
+K048,2024-01-15,Wstrzymanie kampanii reklamowej,negatywny,-23200
+K049,2024-07-17,Wdrożenie systemu CRM,pozytywny,17300
+K049,2024-01-02,Podwyżka cen o 8%,pozytywny,8200
+K049,2024-01-17,Utrata kluczowego klienta,negatywny,-53500
+K049,2024-03-18,Wstrzymanie kampanii reklamowej,negatywny,-17700
+K049,2025-06-25,Renegocjacja umów z dostawcami,pozytywny,5600
+K049,2024-08-09,Podwyżka cen o 8%,pozytywny,27300
+K049,2025-06-08,Wstrzymanie kampanii reklamowej,negatywny,-600
+K050,2024-04-13,Podwyżka cen o 8%,pozytywny,26500
+K050,2025-05-25,Podwyżka cen o 8%,pozytywny,33700
+K050,2024-08-16,Wstrzymanie kampanii reklamowej,negatywny,-5500
+K050,2025-01-03,Wdrożenie systemu CRM,pozytywny,11300
+K050,2024-06-08,Ekspansja na rynek zagraniczny,pozytywny,74600
+K050,2024-11-11,Wdrożenie systemu CRM,pozytywny,4000

@@ -1,0 +1,51 @@
+ID,Nazwa,Branza,Region,RokZalozenia,Pracownicy,Model,Kondycja
+K001,Kameleon Studio S.A.,E-commerce,Kujawsko-pomorskie,2021,203,B2B2C,Rozwojowa
+K002,Forte Lab Sp. z o.o.,Handel detaliczny,Małopolskie,2023,122,B2B2C,Zagrożona
+K003,Orion Systems Sp. z o.o.,Edukacja online,Mazowieckie,2016,90,B2B2C,Stabilna
+K004,Promień Group Sp. z o.o.,Logistyka,Pomorskie,2021,89,B2B,Rozwojowa
+K005,Alfa Polska S.A.,Logistyka,Zachodniopomorskie,2009,123,B2B,Stabilna
+K006,Solaris Studio Sp. j.,Gastronomia,Zachodniopomorskie,2009,94,B2B2C,Stabilna
+K007,Echo Tech Sp. j.,Handel detaliczny,Wielkopolskie,2017,208,B2B2C,Stabilna
+K008,Lumen Group S.A.,Usługi budowlane,Wielkopolskie,2009,22,B2B,Stabilna
+K009,Bałtyk Market Sp. j.,E-commerce,Podkarpackie,2009,167,B2B2C,Rozwojowa
+K010,Topaz Systems Sp. z o.o.,Handel detaliczny,Wielkopolskie,2009,23,B2B,Stabilna
+K011,Horyzont Foods S.A.,E-commerce,Wielkopolskie,2019,21,B2C,Zagrożona
+K012,Cedr Foods Sp. z o.o.,Edukacja online,Śląskie,2023,135,B2B,Rozwojowa
+K013,Cedr Polska Sp. z o.o.,Logistyka,Śląskie,2016,121,B2C,Stabilna
+K014,Granit Tech Sp. z o.o.,Fitness / Zdrowie,Lubelskie,2010,10,B2B,Stabilna
+K015,Orion Polska Sp. z o.o.,Handel detaliczny,Kujawsko-pomorskie,2014,191,B2B2C,Rozwojowa
+K016,Korab Group Sp. j.,Fitness / Zdrowie,Zachodniopomorskie,2017,70,B2B2C,Rozwojowa
+K017,Wisła Express Sp. z o.o.,Gastronomia,Śląskie,2023,214,B2B2C,Stabilna
+K018,Topaz Express Sp. z o.o.,Usługi budowlane,Podkarpackie,2016,165,B2B,Zagrożona
+K019,Wisła Pro Sp. z o.o.,Usługi budowlane,Małopolskie,2013,42,B2B2C,Rozwojowa
+K020,Tatra Market Sp. z o.o.,Gastronomia,Małopolskie,2022,64,B2B2C,Stabilna
+K021,Pixel Logistic Sp. z o.o.,Agencja marketingowa,Podkarpackie,2009,57,B2B,Zagrożona
+K022,Solaris Systems Sp. z o.o.,IT / Software,Wielkopolskie,2023,124,B2C,Stabilna
+K023,Brzoza Studio Sp. z o.o.,Usługi budowlane,Śląskie,2014,148,B2B,Rozwojowa
+K024,Smart Market Sp. z o.o.,Edukacja online,Śląskie,2015,215,B2B,Zagrożona
+K025,Awangarda Foods Sp. z o.o.,Gastronomia,Małopolskie,2014,151,B2C,Stabilna
+K026,Greenline Partners Sp. z o.o.,E-commerce,Pomorskie,2022,30,B2C,Stabilna
+K027,Polmix Trade Sp. j.,Produkcja,Kujawsko-pomorskie,2016,17,B2C,Zagrożona
+K028,Nordis Tech Sp. z o.o.,Gastronomia,Łódzkie,2008,140,B2B,Zagrożona
+K029,Forte Polska Sp. j.,Usługi budowlane,Zachodniopomorskie,2021,180,B2B,Stabilna
+K030,Topaz Polska Sp. z o.o.,Gastronomia,Lubelskie,2016,46,B2B2C,Zagrożona
+K031,Korab Group Sp. z o.o.,Agencja marketingowa,Kujawsko-pomorskie,2011,117,B2B,Stabilna
+K032,Orion Pro Sp. j.,Agencja marketingowa,Śląskie,2010,19,B2B,Rozwojowa
+K033,Pixel Design S.A.,Agencja marketingowa,Mazowieckie,2021,218,B2B2C,Stabilna
+K034,Nordis Express S.A.,Gastronomia,Pomorskie,2016,204,B2B2C,Zagrożona
+K035,Drzewko Design Sp. z o.o.,Gastronomia,Podkarpackie,2019,211,B2C,Stabilna
+K036,Delta Logistic Sp. j.,Gastronomia,Śląskie,2022,148,B2B2C,Rozwojowa
+K037,Pixel Pro Sp. z o.o.,E-commerce,Małopolskie,2011,109,B2B2C,Zagrożona
+K038,Sokół Solutions Sp. z o.o.,Fitness / Zdrowie,Mazowieckie,2008,95,B2B,Stabilna
+K039,Promień Systems Sp. z o.o.,E-commerce,Kujawsko-pomorskie,2017,62,B2B2C,Rozwojowa
+K040,Korab Solutions S.A.,E-commerce,Podkarpackie,2008,70,B2B2C,Rozwojowa
+K041,Bałtyk Works S.A.,E-commerce,Małopolskie,2017,181,B2B,Zagrożona
+K042,Nordis Market Sp. j.,Edukacja online,Pomorskie,2014,112,B2B2C,Zagrożona
+K043,Kontur Lab Sp. z o.o.,Agencja marketingowa,Śląskie,2023,218,B2C,Stabilna
+K044,Gepard Works Sp. z o.o.,Gastronomia,Wielkopolskie,2016,198,B2B,Stabilna
+K045,Mistral Polska Sp. z o.o.,IT / Software,Lubelskie,2021,14,B2C,Zagrożona
+K046,Horyzont Market Sp. j.,Gastronomia,Łódzkie,2016,141,B2C,Stabilna
+K047,Drzewko Design Sp. j.,Gastronomia,Pomorskie,2012,219,B2B2C,Zagrożona
+K048,Bałtyk Tech Sp. z o.o.,Usługi budowlane,Wielkopolskie,2010,65,B2C,Stabilna
+K049,Wisła Partners Sp. z o.o.,Usługi budowlane,Wielkopolskie,2011,185,B2B2C,Stabilna
+K050,Tatra Studio Sp. j.,Usługi budowlane,Dolnośląskie,2013,149,B2B2C,Stabilna

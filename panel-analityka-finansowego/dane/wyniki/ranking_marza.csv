@@ -1,0 +1,51 @@
+pozycja,Nazwa,Branza,Kondycja,przychod_mc,zysk_mc,marza_proc
+1,Granit Tech Sp. z o.o.,Fitness / Zdrowie,Stabilna,147856.0,58428.0,39.5
+2,Brzoza Studio Sp. z o.o.,Usługi budowlane,Rozwojowa,411717.0,141506.0,34.4
+3,Orion Polska Sp. z o.o.,Handel detaliczny,Rozwojowa,631250.0,211111.0,33.4
+4,Solaris Systems Sp. z o.o.,IT / Software,Stabilna,661233.0,219489.0,33.2
+5,Orion Systems Sp. z o.o.,Edukacja online,Stabilna,200961.0,65006.0,32.3
+6,Delta Logistic Sp. j.,Gastronomia,Rozwojowa,186394.0,56700.0,30.4
+7,Cedr Foods Sp. z o.o.,Edukacja online,Rozwojowa,72294.0,21806.0,30.2
+8,Pixel Design S.A.,Agencja marketingowa,Stabilna,210100.0,61244.0,29.2
+9,Wisła Partners Sp. z o.o.,Usługi budowlane,Stabilna,1020778.0,291911.0,28.6
+10,Wisła Pro Sp. z o.o.,Usługi budowlane,Rozwojowa,290794.0,81406.0,28.0
+11,Kameleon Studio S.A.,E-commerce,Rozwojowa,645989.0,175106.0,27.1
+12,Tatra Studio Sp. j.,Usługi budowlane,Stabilna,356228.0,89261.0,25.1
+13,Cedr Polska Sp. z o.o.,Logistyka,Stabilna,341939.0,84800.0,24.8
+14,Promień Group Sp. z o.o.,Logistyka,Rozwojowa,402089.0,99511.0,24.7
+15,Korab Group Sp. j.,Fitness / Zdrowie,Rozwojowa,147794.0,36356.0,24.6
+16,Lumen Group S.A.,Usługi budowlane,Stabilna,121572.0,29561.0,24.3
+17,Wisła Express Sp. z o.o.,Gastronomia,Stabilna,490128.0,114961.0,23.5
+18,Orion Pro Sp. j.,Agencja marketingowa,Rozwojowa,128283.0,29256.0,22.8
+19,Korab Solutions S.A.,E-commerce,Rozwojowa,178594.0,40361.0,22.6
+20,Tatra Market Sp. z o.o.,Gastronomia,Stabilna,195822.0,42317.0,21.6
+21,Promień Systems Sp. z o.o.,E-commerce,Rozwojowa,228128.0,48911.0,21.4
+22,Kontur Lab Sp. z o.o.,Agencja marketingowa,Stabilna,263506.0,53928.0,20.5
+23,Bałtyk Tech Sp. z o.o.,Usługi budowlane,Stabilna,419256.0,80167.0,19.1
+24,Echo Tech Sp. j.,Handel detaliczny,Stabilna,648444.0,118761.0,18.3
+25,Solaris Studio Sp. j.,Gastronomia,Stabilna,144317.0,21489.0,14.9
+26,Bałtyk Market Sp. j.,E-commerce,Rozwojowa,91306.0,12656.0,13.9
+27,Greenline Partners Sp. z o.o.,E-commerce,Stabilna,163533.0,22211.0,13.6
+28,Forte Polska Sp. j.,Usługi budowlane,Stabilna,540650.0,65728.0,12.2
+29,Alfa Polska S.A.,Logistyka,Stabilna,142633.0,14267.0,10.0
+30,Nordis Tech Sp. z o.o.,Gastronomia,Zagrożona,159272.0,15744.0,9.9
+31,Smart Market Sp. z o.o.,Edukacja online,Zagrożona,514244.0,48528.0,9.4
+32,Pixel Logistic Sp. z o.o.,Agencja marketingowa,Zagrożona,211067.0,18839.0,8.9
+33,Horyzont Market Sp. j.,Gastronomia,Stabilna,130939.0,11561.0,8.8
+34,Bałtyk Works S.A.,E-commerce,Zagrożona,286044.0,24628.0,8.6
+35,Mistral Polska Sp. z o.o.,IT / Software,Zagrożona,209061.0,17833.0,8.5
+36,Sokół Solutions Sp. z o.o.,Fitness / Zdrowie,Stabilna,105856.0,4861.0,4.6
+37,Drzewko Design Sp. z o.o.,Gastronomia,Stabilna,119667.0,5494.0,4.6
+38,Gepard Works Sp. z o.o.,Gastronomia,Stabilna,232811.0,9300.0,4.0
+39,Korab Group Sp. z o.o.,Agencja marketingowa,Stabilna,168739.0,4756.0,2.8
+40,Topaz Systems Sp. z o.o.,Handel detaliczny,Stabilna,79806.0,1978.0,2.5
+41,Pixel Pro Sp. z o.o.,E-commerce,Zagrożona,522678.0,7800.0,1.5
+42,Awangarda Foods Sp. z o.o.,Gastronomia,Stabilna,224694.0,-5211.0,-2.3
+43,Polmix Trade Sp. j.,Produkcja,Zagrożona,133411.0,-4072.0,-3.1
+44,Topaz Express Sp. z o.o.,Usługi budowlane,Zagrożona,533267.0,-27456.0,-5.1
+45,Horyzont Foods S.A.,E-commerce,Zagrożona,101828.0,-9717.0,-9.5
+46,Topaz Polska Sp. z o.o.,Gastronomia,Zagrożona,52011.0,-5772.0,-11.1
+47,Nordis Market Sp. j.,Edukacja online,Zagrożona,185411.0,-21944.0,-11.8
+48,Forte Lab Sp. z o.o.,Handel detaliczny,Zagrożona,255156.0,-32700.0,-12.8
+49,Drzewko Design Sp. j.,Gastronomia,Zagrożona,158561.0,-25306.0,-16.0
+50,Nordis Express S.A.,Gastronomia,Zagrożona,147794.0,-29967.0,-20.3

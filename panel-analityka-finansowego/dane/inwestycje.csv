@@ -1,0 +1,228 @@
+ID,Kategoria,Kwota,OczekiwanyROI
+K001,Badania i rozwój (R&D),135200,55.3
+K001,Technologia / IT,111800,20.5
+K001,Marketing i reklama,44500,29.9
+K001,Sprzęt i maszyny,135700,6.8
+K001,Zatrudnienie,91000,-3.0
+K002,Badania i rozwój (R&D),20000,59.8
+K002,Technologia / IT,30600,-5.8
+K002,Zapasy / magazyn,18100,24.2
+K003,Nieruchomości,51600,54.0
+K003,Sprzęt i maszyny,46100,11.3
+K003,Technologia / IT,49900,29.2
+K003,Badania i rozwój (R&D),18200,18.1
+K003,Zatrudnienie,36300,40.2
+K003,Marketing i reklama,29400,9.7
+K004,Marketing i reklama,56600,7.5
+K004,Nieruchomości,128600,-4.6
+K004,Badania i rozwój (R&D),147800,37.0
+K004,Szkolenia zespołu,36200,-2.4
+K005,Zapasy / magazyn,20500,17.4
+K005,Technologia / IT,43900,-13.0
+K005,Szkolenia zespołu,37200,24.0
+K005,Sprzęt i maszyny,54800,-5.8
+K006,Zatrudnienie,15800,-5.4
+K006,Nieruchomości,20300,25.2
+K006,Badania i rozwój (R&D),14900,26.2
+K006,Sprzęt i maszyny,44700,25.4
+K006,Technologia / IT,22100,4.8
+K006,Marketing i reklama,42700,18.9
+K007,Badania i rozwój (R&D),105100,19.6
+K007,Zatrudnienie,96200,-7.0
+K007,Szkolenia zespołu,95600,46.8
+K008,Marketing i reklama,5300,48.1
+K008,Sprzęt i maszyny,7300,22.4
+K008,Technologia / IT,20400,15.9
+K009,Marketing i reklama,23100,37.0
+K009,Sprzęt i maszyny,31100,-7.8
+K009,Zapasy / magazyn,20900,38.3
+K009,Badania i rozwój (R&D),37000,52.4
+K010,Marketing i reklama,12800,15.3
+K010,Zatrudnienie,32400,28.5
+K010,Szkolenia zespołu,26700,10.1
+K010,Badania i rozwój (R&D),14400,-5.5
+K010,Technologia / IT,15700,14.7
+K010,Zapasy / magazyn,16500,9.0
+K011,Szkolenia zespołu,11800,34.6
+K011,Zapasy / magazyn,38300,27.9
+K011,Nieruchomości,11600,-1.4
+K012,Zapasy / magazyn,5700,11.6
+K012,Sprzęt i maszyny,14800,40.7
+K012,Zatrudnienie,9200,32.4
+K012,Marketing i reklama,6500,-9.8
+K012,Nieruchomości,19100,11.3
+K013,Zapasy / magazyn,54700,25.6
+K013,Badania i rozwój (R&D),75100,22.7
+K013,Szkolenia zespołu,28700,14.4
+K013,Technologia / IT,28600,43.3
+K013,Zatrudnienie,88600,19.2
+K014,Sprzęt i maszyny,21400,55.2
+K014,Badania i rozwój (R&D),6000,41.6
+K014,Technologia / IT,9200,38.8
+K014,Nieruchomości,12600,45.3
+K014,Szkolenia zespołu,20900,24.2
+K014,Zatrudnienie,11400,22.7
+K015,Nieruchomości,84900,40.9
+K015,Marketing i reklama,74900,9.7
+K015,Technologia / IT,75600,20.7
+K015,Zatrudnienie,58800,32.5
+K015,Badania i rozwój (R&D),107000,42.2
+K015,Zapasy / magazyn,160300,16.7
+K016,Badania i rozwój (R&D),59100,32.2
+K016,Technologia / IT,61100,41.3
+K016,Nieruchomości,12400,51.4
+K016,Szkolenia zespołu,31800,46.1
+K016,Sprzęt i maszyny,22600,6.5
+K017,Technologia / IT,93600,10.5
+K017,Zapasy / magazyn,36100,-6.1
+K017,Badania i rozwój (R&D),100700,42.8
+K017,Sprzęt i maszyny,116400,15.8
+K017,Szkolenia zespołu,79500,-4.5
+K017,Marketing i reklama,98100,4.8
+K018,Zapasy / magazyn,149300,22.4
+K018,Zatrudnienie,105300,59.7
+K018,Sprzęt i maszyny,145700,9.0
+K018,Technologia / IT,108100,44.7
+K018,Szkolenia zespołu,194400,-11.5
+K018,Marketing i reklama,34700,46.8
+K019,Nieruchomości,89100,-12.6
+K019,Sprzęt i maszyny,39100,6.1
+K019,Szkolenia zespołu,61400,49.2
+K019,Zatrudnienie,53900,5.0
+K019,Technologia / IT,24000,1.5
+K020,Zatrudnienie,38000,9.5
+K020,Technologia / IT,39600,47.7
+K020,Szkolenia zespołu,43200,52.8
+K021,Zatrudnienie,30400,16.5
+K021,Technologia / IT,75400,8.6
+K021,Badania i rozwój (R&D),24100,4.7
+K021,Sprzęt i maszyny,19400,3.7
+K022,Nieruchomości,173800,48.4
+K022,Zapasy / magazyn,179900,48.1
+K022,Zatrudnienie,119800,15.0
+K022,Badania i rozwój (R&D),203600,-9.4
+K023,Nieruchomości,67800,35.2
+K023,Technologia / IT,27800,19.8
+K023,Badania i rozwój (R&D),82000,34.4
+K024,Marketing i reklama,66500,45.8
+K024,Badania i rozwój (R&D),68300,10.8
+K024,Zatrudnienie,63100,23.5
+K024,Zapasy / magazyn,49600,22.8
+K024,Technologia / IT,48800,11.9
+K025,Sprzęt i maszyny,19900,-5.3
+K025,Marketing i reklama,48700,-10.6
+K025,Zapasy / magazyn,28200,28.8
+K025,Zatrudnienie,31700,40.8
+K025,Badania i rozwój (R&D),32400,50.8
+K025,Nieruchomości,23500,21.1
+K026,Badania i rozwój (R&D),9100,-14.0
+K026,Zatrudnienie,44400,-8.9
+K026,Zapasy / magazyn,61900,-4.2
+K026,Technologia / IT,63000,-11.9
+K026,Szkolenia zespołu,8600,40.8
+K027,Badania i rozwój (R&D),27800,-10.0
+K027,Technologia / IT,32200,34.3
+K027,Szkolenia zespołu,18000,-8.9
+K028,Sprzęt i maszyny,35500,2.7
+K028,Marketing i reklama,10200,6.3
+K028,Zapasy / magazyn,30300,8.0
+K029,Badania i rozwój (R&D),158500,-14.7
+K029,Sprzęt i maszyny,87700,41.2
+K029,Marketing i reklama,86800,46.1
+K029,Zapasy / magazyn,150200,8.8
+K030,Marketing i reklama,13400,46.1
+K030,Zapasy / magazyn,4700,33.5
+K030,Szkolenia zespołu,5500,-4.4
+K031,Sprzęt i maszyny,12500,24.4
+K031,Marketing i reklama,22000,43.3
+K031,Badania i rozwój (R&D),21200,59.5
+K032,Zatrudnienie,31600,41.7
+K032,Marketing i reklama,51400,-10.8
+K032,Nieruchomości,48100,24.2
+K032,Szkolenia zespołu,23100,3.6
+K032,Sprzęt i maszyny,25400,-4.0
+K032,Zapasy / magazyn,41600,9.4
+K033,Szkolenia zespołu,42800,6.8
+K033,Marketing i reklama,58600,-6.2
+K033,Sprzęt i maszyny,42100,12.5
+K034,Zatrudnienie,64800,-12.3
+K034,Badania i rozwój (R&D),12900,37.8
+K034,Szkolenia zespołu,46600,17.4
+K034,Zapasy / magazyn,10300,9.2
+K034,Sprzęt i maszyny,23100,25.4
+K035,Nieruchomości,46700,43.5
+K035,Zatrudnienie,7900,16.0
+K035,Zapasy / magazyn,41700,-9.2
+K035,Sprzęt i maszyny,42500,50.5
+K035,Technologia / IT,10300,50.6
+K035,Badania i rozwój (R&D),28800,28.0
+K036,Sprzęt i maszyny,33100,19.6
+K036,Zapasy / magazyn,50700,-6.4
+K036,Nieruchomości,29100,-2.9
+K036,Marketing i reklama,15600,-5.9
+K036,Szkolenia zespołu,15600,35.8
+K037,Szkolenia zespołu,63500,8.2
+K037,Technologia / IT,130300,32.0
+K037,Nieruchomości,73200,-8.6
+K037,Zatrudnienie,47300,-5.4
+K038,Badania i rozwój (R&D),46100,39.9
+K038,Nieruchomości,22200,10.6
+K038,Technologia / IT,34400,44.5
+K038,Zapasy / magazyn,12000,14.3
+K038,Zatrudnienie,22000,50.5
+K039,Zapasy / magazyn,53500,3.2
+K039,Badania i rozwój (R&D),57200,11.2
+K039,Nieruchomości,60800,17.5
+K039,Szkolenia zespołu,66500,44.3
+K040,Zapasy / magazyn,38500,10.1
+K040,Szkolenia zespołu,13600,1.1
+K040,Badania i rozwój (R&D),37900,32.9
+K041,Technologia / IT,32700,8.8
+K041,Badania i rozwój (R&D),13600,46.4
+K041,Zapasy / magazyn,37600,29.0
+K041,Sprzęt i maszyny,70700,-4.7
+K042,Technologia / IT,78500,57.3
+K042,Marketing i reklama,43900,27.5
+K042,Zapasy / magazyn,91600,31.3
+K042,Nieruchomości,67300,19.2
+K042,Sprzęt i maszyny,12200,45.9
+K042,Zatrudnienie,12800,11.9
+K043,Marketing i reklama,68000,19.1
+K043,Nieruchomości,54300,37.5
+K043,Szkolenia zespołu,63900,6.6
+K043,Zatrudnienie,47200,18.1
+K043,Sprzęt i maszyny,82600,38.9
+K044,Technologia / IT,36600,11.1
+K044,Nieruchomości,73100,32.5
+K044,Zatrudnienie,28100,27.7
+K044,Badania i rozwój (R&D),50700,-6.2
+K044,Zapasy / magazyn,35200,-1.1
+K044,Sprzęt i maszyny,56300,-1.8
+K045,Zapasy / magazyn,71300,6.4
+K045,Badania i rozwój (R&D),50100,-7.0
+K045,Technologia / IT,40800,-4.8
+K045,Marketing i reklama,28600,34.7
+K046,Nieruchomości,21200,18.2
+K046,Badania i rozwój (R&D),48000,-1.7
+K046,Zatrudnienie,33500,32.8
+K046,Sprzęt i maszyny,44400,11.5
+K046,Zapasy / magazyn,29100,32.4
+K047,Sprzęt i maszyny,14700,15.4
+K047,Technologia / IT,12600,22.8
+K047,Zatrudnienie,54500,57.1
+K047,Badania i rozwój (R&D),47700,9.9
+K047,Szkolenia zespołu,28500,27.6
+K047,Marketing i reklama,29900,36.8
+K048,Sprzęt i maszyny,125700,24.8
+K048,Marketing i reklama,136800,28.0
+K048,Nieruchomości,104400,44.6
+K048,Zapasy / magazyn,61300,6.1
+K048,Badania i rozwój (R&D),106500,-1.8
+K048,Szkolenia zespołu,34900,38.1
+K049,Technologia / IT,37300,-9.9
+K049,Zatrudnienie,264800,37.9
+K049,Badania i rozwój (R&D),87600,-9.6
+K050,Zapasy / magazyn,16600,58.8
+K050,Szkolenia zespołu,63200,56.9
+K050,Marketing i reklama,87500,7.1
+K050,Technologia / IT,19700,20.1
